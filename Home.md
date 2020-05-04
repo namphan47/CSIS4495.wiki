@@ -1,1 +1,1 @@
-[Meetings Notes](https://collegedouglas-my.sharepoint.com/:f:/r/personal/phana1_student_douglascollege_ca/Documents/MeetingNotes?csf=1&web=1)
+[Meetings Notes](https://collegedouglas-my.sharepoint.com/:f:/g/personal/phana1_student_douglascollege_ca/EnYePyO5hUNAoVcEo_TyLPgBGZeIMo7fdF42yaS8MEyBtw)
